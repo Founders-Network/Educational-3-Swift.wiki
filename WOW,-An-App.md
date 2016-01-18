@@ -32,7 +32,8 @@ override func viewDidLoad() {
 ```
 
 We want our app to have some real functionality don't we? So lets make a function!  
-We have created below, a function called shuffleArray that can store any data type as indicated by the <T>. 
+We have created below, a function called shuffleArray that will have as its input array of any data type as indicated by the <T>, and will return an array of the same data type as the input. 
+Through the control flow we can gather that this function is  
 
 ```swift
 func shuffleArray<T>(var array: [T]) -> [T] {
@@ -61,4 +62,3 @@ func shuffleArray<T>(var array: [T]) -> [T] {
         button4.backgroundColor = basicColors[3]
     }
     
-
