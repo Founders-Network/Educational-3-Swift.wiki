@@ -78,4 +78,36 @@ In this function we begin by setting the colors of the variables blue, orange, p
         button3.backgroundColor = basicColors[2]
         button4.backgroundColor = basicColors[3]
     }
+
+ func updateScore() {
+        score++
+        self.scoreLabel.text = "score: \(score)"
+    }
+
     
+    @IBAction func b1action(sender: AnyObject) {
+        if circle.backgroundColor == button1.backgroundColor {
+            randomBasicColors()
+            updateScore()
+        }
+
+    }
+    @IBAction func b2action(sender: AnyObject) {
+        if circle.backgroundColor == button2.backgroundColor {
+            randomBasicColors()
+            updateScore()
+        }
+    }
+    @IBAction func b3action(sender: AnyObject) {
+        if circle.backgroundColor == button3.backgroundColor {
+            randomBasicColors()
+            updateScore()
+        }
+    }
+    @IBAction func b4action(sender: AnyObject) {
+        if circle.backgroundColor == button4.backgroundColor {
+            randomBasicColors()
+            updateScore()
+        }
+    }
+
