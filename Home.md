@@ -1,7 +1,7 @@
 ## **Welcome to the Educational-3-Swift wiki!**
 
 <img src="https://upload.wikimedia.org/wikipedia/fr/d/da/Logo_xcode.png" height = "250" width = "250">*Xcode*<img src="https://upload.wikimedia.org/wikipedia/commons/2/20/Swift_logo_with_text.svg" height = "250" width="350">*Swift*
-
+<br>
 
 If you have a Mac, please download and run Xcode before coming to the Educational. You can install Xcode for FREE from the Mac App Store. (There won’t be time to download Xcode during the Educational). 
 
