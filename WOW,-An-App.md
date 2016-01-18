@@ -59,8 +59,8 @@ In this function we begin by setting the colors of the variables blue, orange, p
 
 //An array called randomNumber is created   
         var randomNumber = [-1, 0, 1, 2, 3]
-//The shuffleArray() function previously created above is invoked on the randomNumber array created,   
-//so that it becomes shuffled. 
+/*The shuffleArray() function previously created above is invoked on the randomNumber array created,   
+*/so that it becomes shuffled. 
         randomNumber = shuffleArray(randomNumber)
         
         circle.backgroundColor = basicColors[randomNumber[0]]
