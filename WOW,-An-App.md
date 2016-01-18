@@ -1,4 +1,4 @@
-Once we have attended to the housekeeping we can get begin to create our very simple but extraordinary app. 
+Once we have attended to the housekeeping we can get begin to create our very simple but outrageously fun app. 
 
 Here we are creating a variable of type integer, that is initialized to a value of 0, and will keep a track of the score. 
 ```swift
