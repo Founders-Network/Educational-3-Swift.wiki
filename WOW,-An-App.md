@@ -89,8 +89,9 @@ Next we create a simple function to update the score, so that each time this fun
 ```
 
 Here is where we implement the rules!
+@IBAction allows you to connect the source code to user interface objects that we have previously created. The sender is the object that called the action. For this function rightly named b1action, if button1 once receives the action and backgroundColor of button1 matches the backgroundColor that appears on the circle button, the randomBasicColors function will fist be called to change the colors of the buttons, and then the users score will be updated. Similar functions are then created for buttons 2, 3 and 4. 
 
-    
+```swift
     @IBAction func b1action(sender: AnyObject) {
         if circle.backgroundColor == button1.backgroundColor {
             randomBasicColors()
@@ -116,3 +117,4 @@ Here is where we implement the rules!
             updateScore()
         }
     }
+```
