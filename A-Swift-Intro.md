@@ -1,5 +1,5 @@
 #Intro to Swift and Programming
-Welcome to the Swift educational! The information provided in this document will simply for a quick introduction to Swift, its syntax and some basic programming knowledge. Swift is Apple's new programming language, first appearing in 2014, it is designed for IOS and OS X, watchOS, tvOS and Linux Operating Systems. It was also created to be more resilient to errors and concise than Apple's other programming language, Objective-C, making it that much easier to pick-up!
+Welcome to the Swift educational! The information provided in this document will simply for a quick introduction to Swift, its syntax and some basic programming knowledge. Swift is Apple's new programming language, first appearing in 2014, it is designed for IOS and OS X, watchOS, tvOS and Linux Operating Systems. It was created to be less error prone and more concise than Apple's other programming language, Objective-C, making it that much easier to pick-up!
 
 First things first, open up your Xcode. Press on "Get started with a playground" and we'll be on our way.
 
