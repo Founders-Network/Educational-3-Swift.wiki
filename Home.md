@@ -43,7 +43,8 @@ var animalSounds = [
 Add your own animal and animal sound into the dictionary, *animalSounds*. Follow the same kind of format that was used to add another shopping list item.
 
 ##Control Flow and Functions
-Explained in the educational...
+
+Functions are self-contained chunks of code that perform a specific task. You give a function a name that identifies what it does, and this name is used to “call” the function to perform its task when needed.
 ```swift
 func calculateStatistics(scores: [Int]) -> (min: Int, max: Int, sum: Int) {
   var min = scores[0]
