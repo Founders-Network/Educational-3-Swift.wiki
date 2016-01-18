@@ -4,8 +4,7 @@ If you have a Mac, please download and run Xcode before coming to the Educationa
 
 If you have a Windows computer, don’t worry! Xcode is only available on Mac, but you can come and sit with a fellow Founders Network member to participate.
 
-<img src="https://upload.wikimedia.org/wikipedia/fr/d/da/Logo_xcode.png" height = "250" width = "400">
-<img src="https://upload.wikimedia.org/wikipedia/commons/2/20/Swift_logo_with_text.svg" height = "250" width="400">    
+<img src="https://upload.wikimedia.org/wikipedia/fr/d/da/Logo_xcode.png" height = "250" width = "300"><img src="https://upload.wikimedia.org/wikipedia/commons/2/20/Swift_logo_with_text.svg" height = "250" width="400">    
 
 
 1) [A Swift Intro](https://github.com/Founders-Network/Educational-3-Swift/wiki/A-Swift-Intro)
