@@ -1,6 +1,8 @@
 ## **Welcome to the Educational-3-Swift wiki!**
 
-If you have a Mac, please download and run Xcode before coming to the Educational. You can install Xcode for FREE from the Mac App Store. (There won’t be time to download Xcode during the Educational)
+If you have a Mac, please download and run Xcode before coming to the Educational. You can install Xcode for FREE from the Mac App Store. (There won’t be time to download Xcode during the Educational). 
+
+Xcode is an IDE (Integrated Development Environment) developed by Apple that containing a rang of tools for developing software for their products. 
 
 If you have a Windows computer, don’t worry! Xcode is only available on Mac, but you can come and sit with a fellow Founders Network member to participate.
 
