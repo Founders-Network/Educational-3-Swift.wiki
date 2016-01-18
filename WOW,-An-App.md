@@ -1,5 +1,5 @@
 
-Ok now lets build our app! This tutorial well serve to better explain the code used in the working files you downloaded earlier, and help you build your very on app using Apple's new programming language for IOS and OS X.  
+Ok now let's build our app! This tutorial well serve to better explain the code used in the working files you downloaded earlier, and help you build your very on app using Apple's new programming language for IOS and OS X.  
 
 Once we have attended to the housekeeping we can get begin to create our very simple yet fun app. 
 You do not have to worry too much about this initial part of the code. It simply works to initialize the View Controller, and you can usually just copy and paste it, making minor changes depending on your app's needs.  
