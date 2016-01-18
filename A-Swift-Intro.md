@@ -5,6 +5,9 @@ First things first, open up your Xcode. Press on "Get started with a playground"
 
 *Note: if you want to see the value of any variables at any time, simply type the variable name on the editor and its value will be shown in the right-hand margin*
 
+
+***
+
 ##Variables and Constants
 In your playground, you should see the following code: 
 ```swift
@@ -24,6 +27,8 @@ In Swift, to print something we just use the write:
 print("put whatever you want in here")
 ```
 
+***
+
 ##Arrays and Dictionaries
 An array is essentially a list of information, and a dictionary is data structure that allows for a key and a value associated with the key. 
 ```swift
@@ -41,6 +46,9 @@ var animalSounds = [
 ```
 <br />**Try this yourself!**<br />
 Add your own animal and animal sound into the dictionary, *animalSounds*. Follow the same kind of format that was used to add another shopping list item.
+
+
+***
 
 ##Control Flow and Functions
 
