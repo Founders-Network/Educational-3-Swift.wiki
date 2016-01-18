@@ -82,3 +82,5 @@ print(statistics.1)
 Print out the smallest of the given numbers in the array.
 
 ***
+
+2) [WOW, An App](https://github.com/Founders-Network/Educational-3-Swift/wiki/WOW,-An-App)
