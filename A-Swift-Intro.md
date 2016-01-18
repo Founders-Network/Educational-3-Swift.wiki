@@ -80,3 +80,5 @@ print(statistics.1)
 ```
 <br />**Try this yourself!**<br />
 Print out the smallest of the given numbers in the array.
+
+***
