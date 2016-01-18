@@ -1,5 +1,22 @@
 Once we have attended to the housekeeping we can get begin to create our very simple but outrageously fun app. 
 
+You do not have to worry about this part of the code. It simply works to initialize the View Controller. 
+```swift
+import UIKit
+
+class ViewController: UIViewController {
+    
+    required init(coder aDecoder: NSCoder)
+    {
+        super.init(coder: aDecoder)
+    }
+    
+    override init(nibName nibNameOrNil: String?, bundle nibBundleOrNil: NSBundle?) {
+        super.init(nibName: nibNameOrNil, bundle: nibBundleOrNil)
+        // Here you can init your properties
+    }
+```
+
 Here we are creating a variable of type integer, that is initialized to a value of 0, and will keep a track of the score. 
 ```swift
 var score : Int = 0
