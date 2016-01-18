@@ -56,7 +56,7 @@ Swift provides many familiar control flow statements from other programming lang
 
 Functions are self-contained chunks of code that perform a specific task. You give a function a name that identifies what it does, and this name is used to “call” the function to perform its task when needed.
 
-The function in the example below is called calculateStatistics, the input parameter here is an array of Integers, called that we have names scores. There are three return variables all of type Int and called min, max and sum respectively. 
+The function in the example below is called calculateStatistics, the input parameter here is an array of Integers, that we have named "scores". There are three return variables all of type Int and called min, max and sum respectively. 
 
 ```swift
 func calculateStatistics(scores: [Int]) -> (min: Int, max: Int, sum: Int) {
