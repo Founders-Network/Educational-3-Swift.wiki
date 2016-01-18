@@ -59,12 +59,19 @@ In this function we begin by setting the colors of the variables blue, orange, p
 
 //An array called randomNumber is created   
         var randomNumber = [-1, 0, 1, 2, 3]
-/*The shuffleArray() function previously created above is invoked on the randomNumber array created,   
-*/so that it becomes shuffled. 
+//The shuffleArray() function previously created above is invoked on the randomNumber array created,   
+//so that it's values becomes shuffled. 
         randomNumber = shuffleArray(randomNumber)
+
+//Next we set the backgroundColor of the circle label we had previously created to a random color. 
         
         circle.backgroundColor = basicColors[randomNumber[0]]
+    
+//Next we shuffle the colors in the basicColors array we have previously created.     
+        
         basicColors = shuffleArray(basicColors)
+
+//The backgroundColor of buttons 1,2,3 and 4 are assigned a color from various indices in the now shuffled basicColors //array.
         button1.backgroundColor = basicColors[0]
         button2.backgroundColor = basicColors[1]
         button3.backgroundColor = basicColors[2]
