@@ -20,7 +20,9 @@ class ViewController: UIViewController {
     }
 ```
 
+
 ***
+
 
 First we create a variable of type integer called "score" that is initialized to a value of 0 and that will keep a track of the user's score. 
 
@@ -28,7 +30,9 @@ First we create a variable of type integer called "score" that is initialized to
 var score : Int = 0
 ```
 
-in the next block of code, we are creating five button variables on the user interface:
+***
+
+In the next block of code, we are creating five button variables on the user interface:
     
 ```swift
     @IBOutlet weak var button1: UIButton!
@@ -37,13 +41,19 @@ in the next block of code, we are creating five button variables on the user int
     @IBOutlet weak var button4: UIButton!
     @IBOutlet weak var circle: UIButton!
 ```
-next, we create a label on the user interface to display the scores:
+
+
+***
+
+Next, we create a label on the user interface to display the scores:
 
 ```swift
     @IBOutlet weak var scoreLabel: UILabel!
 ```
 
-we then override the viewDidLoad() function so that when the screen screen or view initially appears, buttons 1, 2, 3 and 4 are all enabled. 
+***
+
+We then override the viewDidLoad() function so that when the screen screen or view initially appears, buttons 1, 2, 3 and 4 are all enabled. 
 
 ```swift
 override func viewDidLoad() {
@@ -53,6 +63,8 @@ override func viewDidLoad() {
         button3.enabled = true
         button4.enabled = true
 ```
+
+***
 
 We want our app to have some real functionality don't we? So lets make a function!  
 We have created below, a function called shuffleArray that will have as its input array of any data type as indicated by the <T>, and will return an array of the same data type as the input. 
@@ -67,6 +79,9 @@ func shuffleArray<T>(var array: [T]) -> [T] {
         return array
     }
 ```
+
+***
+
 In this function we begin by setting the colors of the variables blue, orange, pink and green, by adjusting the composition of the primary colors that it is composed of. Note that alpha is simple the opacity, measured on a scale from 0 to 1.  
 
 
@@ -103,6 +118,8 @@ In this function we begin by setting the colors of the variables blue, orange, p
     }
 ```
 
+***
+
 Next we create a simple function to update the score, so that each time this function is called the score variable is incremented by a value of 1 and the scoreLabel will display that value. 
 ```swift
  func updateScore() {
@@ -110,6 +127,8 @@ Next we create a simple function to update the score, so that each time this fun
         self.scoreLabel.text = "score: \(score)"
     }
 ```
+
+***
 
 Here is where we implement the rules!
 @IBAction allows you to connect the source code to user interface objects that we have previously created. The sender is the object that called the action, and this case, the sender can be any of the objects we previously created.  For this function rightly named b1action, if button1 once receives the action and backgroundColor of button1 matches the backgroundColor that appears on the circle button, the randomBasicColors function will fist be called to change the colors of the buttons. And then the user's score will be updated. Similar functions are then created for buttons 2, 3 and 4. 
@@ -141,3 +160,5 @@ Here is where we implement the rules!
         }
     }
 ```
+
+***
