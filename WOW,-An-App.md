@@ -1,3 +1,7 @@
+.markdown-here-wrapper {
+  font-family: Verdana, sans;
+}
+
 Once we have attended to the housekeeping we can get begin to create our very simple but outrageously fun app. 
 
 You do not have to worry about this part of the code. It simply works to initialize the View Controller. 
