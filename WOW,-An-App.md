@@ -21,7 +21,7 @@ class ViewController: UIViewController {
 ```
 
 
-**
+***
 
 
 First we create a variable of type integer called "score" that is initialized to a value of 0 and that will keep a track of the user's score. 
