@@ -1,6 +1,6 @@
-Roses are <span style="color:red">red</span>, violets are <span style="color:blue">blue</span>
-
-
+```html
+<span style="font-family: 'Lucida Console';">foo</span>
+```
 
 Once we have attended to the housekeeping we can get begin to create our very simple but outrageously fun app. 
 
