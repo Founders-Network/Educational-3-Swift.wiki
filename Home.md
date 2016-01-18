@@ -8,6 +8,6 @@ If you have a Windows computer, don’t worry! Xcode is only available on Mac, b
 
 <img src="https://upload.wikimedia.org/wikipedia/fr/d/da/Logo_xcode.png" height = "250" width = "250">*Xcode*<img src="https://upload.wikimedia.org/wikipedia/commons/2/20/Swift_logo_with_text.svg" height = "250" width="350">*Swift*  
 
-1) [# A Swift Intro](https://github.com/Founders-Network/Educational-3-Swift/wiki/A-Swift-Intro)
+1) [A Swift Intro](https://github.com/Founders-Network/Educational-3-Swift/wiki/A-Swift-Intro)
 
 2) [WOW, An App](https://github.com/Founders-Network/Educational-3-Swift/wiki/WOW,-An-App)
