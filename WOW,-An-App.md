@@ -1,4 +1,4 @@
-# Let's Build Our App!
+# Ok, Now Let's Build Our App!
 
 This tutorial well serve to better explain the code used in the working files you downloaded earlier. 
 
