@@ -78,11 +78,17 @@ In this function we begin by setting the colors of the variables blue, orange, p
         button3.backgroundColor = basicColors[2]
         button4.backgroundColor = basicColors[3]
     }
+```
 
+Next we create a simple function to update the score, so that each time this function is called the score variable is incremented by a value of 1 and the scoreLabel will display that value. 
+```swift
  func updateScore() {
         score++
         self.scoreLabel.text = "score: \(score)"
     }
+```
+
+Here is where we implement the rules!
 
     
     @IBAction func b1action(sender: AnyObject) {
@@ -110,4 +116,3 @@ In this function we begin by setting the colors of the variables blue, orange, p
             updateScore()
         }
     }
-
