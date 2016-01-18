@@ -33,7 +33,7 @@ override func viewDidLoad() {
 
 We want our app to have some real functionality don't we? So lets make a function!  
 We have created below, a function called shuffleArray that will have as its input array of any data type as indicated by the <T>, and will return an array of the same data type as the input. 
-Through the control flow we can gather that this function is  
+This function iterates through each index in the array, and each time generates a random value that is stored in the variable randomIndex, the stored in the original array index is then swapped with the value stored at the randomIndex of the array, it is through this way that the array is eventually shuffled. 
 
 ```swift
 func shuffleArray<T>(var array: [T]) -> [T] {
@@ -43,13 +43,20 @@ func shuffleArray<T>(var array: [T]) -> [T] {
         }
         return array
     }
-    
+```
+In this function we begin by setting the colors of the variables blue, orange, pink and green, by adjusting the composition of the primary colors that it is composed of. Note that alpha is simple the opacity, measured on a scale from 0 to 1.  
+
+
+```swift    
     func randomBasicColors() {
         let blue = UIColor(red: 0x66/255, green: 0x99/255, blue: 0xff/255, alpha: 1.0)
         let orange = UIColor(red: 0xff/255, green: 0xcc/255, blue: 0x66/255, alpha: 1.0)
         let pink = UIColor(red: 0xff/255, green: 0x99/255, blue: 0x99/255, alpha: 1.0)
         let green = UIColor(red: 0x75/255, green: 0xff/255, blue: 0xa3/255, alpha: 1.0)
+
+//An array called basicColors is created, composed of the colors created above. 
         var basicColors = [blue, orange, pink, green]
+
         
         var randomNumber = [-1, 0, 1, 2, 3]
         randomNumber = shuffleArray(randomNumber)
