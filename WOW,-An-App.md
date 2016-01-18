@@ -1,6 +1,6 @@
-.markdown-here-wrapper {
-  font-family: Verdana, sans;
-}
+Roses are <span style="color:red; font-family:Georgia; font-size:2em;">red.</span>
+
+
 
 Once we have attended to the housekeeping we can get begin to create our very simple but outrageously fun app. 
 
