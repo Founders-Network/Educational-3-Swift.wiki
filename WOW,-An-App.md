@@ -1,8 +1,9 @@
 
-Ok now lets build our app! This tutorial well serve to better explain the code used in the working files you downloaded earlier.  
+Ok now lets build our app! This tutorial well serve to better explain the code used in the working files you downloaded earlier, and help you build your very on app using Apple's new programming language for IOS and OS X.  
 
-Once we have attended to the housekeeping we can get begin to create our very simple but outrageously fun app. 
-You do not have to worry about this part of the code. It simply works to initialize the View Controller. 
+Once we have attended to the housekeeping we can get begin to create our very simple yet fun app. 
+You do not have to worry too much about this initial part of the code. It simply works to initialize the View Controller, and you can usually just copy and paste it, making minor changes depending on your app's needs.  
+
 ```swift
 import UIKit
 
@@ -19,7 +20,8 @@ class ViewController: UIViewController {
     }
 ```
 
-Here we are creating a variable of type integer, that is initialized to a value of 0, and will keep a track of the score. 
+First we create a variable of type integer called "score" that is initialized to a value of 0 and that will keep a track of the user's score. 
+
 ```swift
 var score : Int = 0
 ```
