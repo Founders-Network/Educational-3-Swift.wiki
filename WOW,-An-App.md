@@ -71,7 +71,7 @@ In this function we begin by setting the colors of the variables blue, orange, p
         
         basicColors = shuffleArray(basicColors)
 
-//The backgroundColor of buttons 1,2,3 and 4 are assigned a color from various indices in the now shuffled basicColors //array.
+//The backgroundColor of buttons 1,2,3 and 4 are assigned a color from various indices in the now shuffled basicColors   //array.
         button1.backgroundColor = basicColors[0]
         button2.backgroundColor = basicColors[1]
         button3.backgroundColor = basicColors[2]
