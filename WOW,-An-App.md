@@ -1,5 +1,6 @@
 
-Ok now lets build our app! This tutorial well serve to better explain the code for the WOW app 
+Ok now lets build our app! This tutorial well serve to better explain the code used in the working files you downloaded earlier.  
+
 Once we have attended to the housekeeping we can get begin to create our very simple but outrageously fun app. 
 You do not have to worry about this part of the code. It simply works to initialize the View Controller. 
 ```swift
