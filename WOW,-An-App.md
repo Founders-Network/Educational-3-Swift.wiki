@@ -1,5 +1,64 @@
 Once we have attended to the housekeeping we can get begin to create our very simple but extraordinary app. 
 
+Here we are creating a variable of type integer, that is initialized to a value of 0, and will keep a track of the score. 
 ```swift
 var score : Int = 0
 ```
+
+in the next block of code, we are creating five button variables on the user interface:
+    
+```swift
+    @IBOutlet weak var button1: UIButton!
+    @IBOutlet weak var button2: UIButton!
+    @IBOutlet weak var button3: UIButton!
+    @IBOutlet weak var button4: UIButton!
+    @IBOutlet weak var circle: UIButton!
+```
+next, we create a label on the user interface to display the scores:
+
+```swift
+    @IBOutlet weak var scoreLabel: UILabel!
+```
+
+we then override the viewDidLoad() function so that when the screen screen or view initially appears, buttons 1, 2, 3 and 4 are all enabled. 
+
+```swift
+override func viewDidLoad() {
+        super.viewDidLoad()
+        button1.enabled = true
+        button2.enabled = true
+        button3.enabled = true
+        button4.enabled = true
+```
+
+We want our app to have some real functionality don't we? So lets make a function!  
+We have created below, a function called shuffleArray that can store any data type as indicated by the <T>. 
+
+```swift
+func shuffleArray<T>(var array: [T]) -> [T] {
+        for index in Array(0..<array.count) {
+            let randomIndex = Int(arc4random_uniform(UInt32(index)))
+            (array[index], array[randomIndex]) = (array[randomIndex], array[index])
+        }
+        return array
+    }
+    
+    func randomBasicColors() {
+        let blue = UIColor(red: 0x66/255, green: 0x99/255, blue: 0xff/255, alpha: 1.0)
+        let orange = UIColor(red: 0xff/255, green: 0xcc/255, blue: 0x66/255, alpha: 1.0)
+        let pink = UIColor(red: 0xff/255, green: 0x99/255, blue: 0x99/255, alpha: 1.0)
+        let green = UIColor(red: 0x75/255, green: 0xff/255, blue: 0xa3/255, alpha: 1.0)
+        var basicColors = [blue, orange, pink, green]
+        
+        var randomNumber = [-1, 0, 1, 2, 3]
+        randomNumber = shuffleArray(randomNumber)
+        
+        circle.backgroundColor = basicColors[randomNumber[0]]
+        basicColors = shuffleArray(basicColors)
+        button1.backgroundColor = basicColors[0]
+        button2.backgroundColor = basicColors[1]
+        button3.backgroundColor = basicColors[2]
+        button4.backgroundColor = basicColors[3]
+    }
+    
+
