@@ -1,3 +1,4 @@
+## A Walk Through
 
 Ok, now let's build our app! This tutorial well serve to better explain the code used in the working files you downloaded earlier. 
 
