@@ -44,7 +44,12 @@ Add your own animal and animal sound into the dictionary, *animalSounds*. Follow
 
 ##Control Flow and Functions
 
+Swift provides many familiar control flow statements from other programming languages. These include for and while loops to perform a task multiple times; if, guard, and switch statements to execute different branches of code based on certain conditions; and statements such as break and continue to transfer the flow of execution to another point in your code.
+
 Functions are self-contained chunks of code that perform a specific task. You give a function a name that identifies what it does, and this name is used to “call” the function to perform its task when needed.
+
+The function in the example below is called calculateStatistics, the input parameter here is an array of Integers, called that we have names scores. There are three return variables all of type Int and called min, max and sum respectively. 
+
 ```swift
 func calculateStatistics(scores: [Int]) -> (min: Int, max: Int, sum: Int) {
   var min = scores[0]
