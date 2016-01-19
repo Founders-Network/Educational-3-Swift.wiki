@@ -68,8 +68,8 @@ override func viewDidLoad() {
 ***
 
 We want our app to have some real functionality don't we? So lets make a function!  
-We have created below, a function called shuffleArray that will have as its input array of any data type as indicated by the <T>, and will return an array of the same data type as the input. 
-This function iterates through each index in the array, and each time generates a random value that is stored in the variable randomIndex, the stored in the original array index is then swapped with the value stored at the randomIndex of the array, it is through this way that the array is eventually shuffled. 
+We have created below, a function called shuffleArray that can have as its input, an array of any data type as indicated by the <T>, and will return an array of the same data type as the input. 
+This function iterates through each index in the array, and each time it generates a random value that is stored in the variable randomIndex, the stored in the original array index is then swapped with the value stored at the randomIndex of the array, it is through this way that the array is eventually shuffled. 
 
 ```swift
 func shuffleArray<T>(var array: [T]) -> [T] {
